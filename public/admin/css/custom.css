@@ -1,0 +1,72 @@
+/* Global background */
+body {
+  background: url('admin/img/background.jpg') no-repeat center center fixed,
+              linear-gradient(135deg, #fdfbfb, #ebedee);
+  background-size: cover;
+  font-family: 'Muli', sans-serif;
+  min-height: 100vh;
+  color: #d15e5e;
+}
+
+/* Navbar */
+.header .navbar {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(223, 27, 27, 0.712);
+}
+.navbar-brand .brand-text {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Sidebar */
+#sidebar {
+  background: #4394e6;
+  min-height: 100vh;
+  padding-top: 20px;
+}
+#sidebar .sidebar-header {
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+#sidebar ul li a {
+  color: #ddd;
+  padding: 10px 20px;
+  display: block;
+  transition: all 0.3s ease;
+}
+#sidebar ul li a:hover {
+  background: #0388f5;
+  color: #fff;
+  border-radius: 4px;
+}
+
+/* Page content */
+.page-content {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 30px;
+  margin: 20px;
+  box-shadow: 0 4px 12px rgba(206, 16, 16, 0.699);
+}
+
+/* Page header */
+.page-header {
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+}
+.page-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #5baa5b;
+}
+
+/* Footer */
+.footer {
+  background: #f8f9fa;
+  padding: 15px;
+  text-align: center;
+  border-top: 1px solid #eaeaea;
+  font-size: 0.9rem;
+  color: #666;
+}
